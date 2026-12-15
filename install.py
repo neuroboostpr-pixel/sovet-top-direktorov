@@ -11,7 +11,7 @@ def same(a,b):
     return contents(a)==contents(b)
 
 def install(base,mode):
-    if not (SOURCE/'SKILL.md').is_file() or len(list((SOURCE/'knowledge').glob('*.*')))!=10:
+    if not (SOURCE/'SKILL.md').is_file() or len(list((SOURCE/'references').glob('*.*')))!=10:
         raise SystemExit('Нет полной базы. Распакуйте комплект целиком.')
     roots=['.agents','.claude'] if mode=='all' else ['.claude' if mode=='claude' else '.agents']
     targets=[base/x/'skills'/'board' for x in roots]

@@ -5,45 +5,59 @@
 
 Девять взглядов на одно бизнес-решение. Проверьте, стоит ли покупать рекламу, нанимать руководителя, открывать новое направление или передавать работу ИИ. На выходе получите решение, сильное возражение, расчёт и план проверки.
 
-**Версия 2.0 · [Скачать комплект](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/sovet-top-direktorov.zip) · [Условия использования](LICENSE.md)**
+**Версия 2.1 · [Скачать комплект](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/sovet-top-direktorov.zip) · [Условия использования](LICENSE.md)**
 
 Бесплатно для личной и коммерческой работы. До установки ознакомьтесь с лицензией. Подпись выше и обе ссылки обязательны при установке и в ответах, включая изменённые версии. Установка означает принятие условий. Для копий сохраняйте лицензию.
 
-## Где полная база
+## Девять полных конспектов
 
-[Открыть 10 текстов с дополнениями](KNOWLEDGE.md) · [Папка с исходными именами](skills/board/knowledge/) · [Исследование](RESEARCH.md) · [Протокол](PROTOCOL.md)
+Нажмите на имя, чтобы читать текст Кирилла Безикова. В конце каждого файла после разделителя добавлены практический пример и вопросы для проверки решения. Исходный конспект сохранён целиком.
 
-В каждом документе сначала сохранён исходный текст автора проекта. В конце добавлен раздел «Дополнение совета 2.0» с разбором, проверкой и ссылками. Оба файла Кирилла сохранены. Исходные конспекты содержат пересказы, мнения и непроверенные цитаты. Иллюстрации из чужой ситуации не заменяют проверку на ваших данных.
+- [Пётр Осипов](skills/board/references/Петр%20Осипов.txt) — цели и повторяемость действий
+- [Михаил Дашкиев](skills/board/references/Михаил%20Дашкиев.txt) — рост, делегирование и роль владельца
+- [Игорь Мгеладзе](skills/board/references/Игорь%20Мгеладзе.txt) — смысл цели и ресурс команды
+- [Игорь Рыбаков](skills/board/references/Игорь%20Рыбаков.txt) — партнёрство, влияние и капитал
+- [Олег Тиньков](skills/board/references/Олег%20Тиньков.txt) — отстройка бренда, сервис и риск
+- [Оскар Хартманн](skills/board/references/Оскар%20Хартманн.txt) — фокус и долгосрочный выбор
+- [Михаил Гребенюк](skills/board/references/Михаил%20Гребенюк.txt) — управление продажами и командой
+- [Андрей Калашников](skills/board/references/Андрей%20Калашников.txt) — регулярное управление и проверка ценности продукта
+- [Кирилл Безиков](skills/board/references/Кирилл%20Безиков.txt) — системный анализ и внедрение ИИ
+
+[Дополнительный документ Кирилла Безикова за 2025 год](skills/board/references/Кирилл_Безиков_Обновленная_База_Знаний_2025.md)
+
+[Скачать все конспекты](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/knowledge.zip)
+
+Совет моделирует подходы по конспектам. Сами эксперты в беседе не участвуют. По умолчанию участники высказываются по очереди. Чтобы сразу получить все девять позиций, напишите /full.
 
 ## Установка за несколько минут
 
 | Где работаете | Что скачать | Что сделать |
 |---|---|---|
-| Claude в браузере или приложении | [board.zip](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/board.zip) | Не распаковывайте. В Plugins → Add → Upload plugin загрузите архив. В прежнем меню Customize → Skills → + → Create skill → Upload a skill. Проверьте включение навыка |
-| Claude Code | [Для Claude Code](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/claude-code.zip) | Распакуйте в папку проекта. Должен получиться путь `.claude/skills/board/SKILL.md`. Начните новый диалог с `/board` |
-| Codex | [Для Codex и Antigravity](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/codex-antigravity.zip) | Распакуйте в папку проекта. Проверьте `.agents/skills/board/SKILL.md`. В новом диалоге наберите `$board` |
-| Google Antigravity | [Для Antigravity и Codex](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/codex-antigravity.zip) | Тот же путь `.agents/skills/board/SKILL.md`. В новом диалоге наберите `/board` |
-| Gemini CLI, GitHub Copilot с поддержкой навыков | [Общий архив](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/codex-antigravity.zip) | Тот же путь в проекте. Попросите использовать навык board |
-| ChatGPT, Gemini и другие чаты с файлами | [Два файла для чата](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/chat.zip) | Распакуйте и прикрепите BOARD.md и KNOWLEDGE.txt вместе. Напишите «Проведи совет по BOARD.md с полной базой KNOWLEDGE.txt» |
-| Telegram | [Полный комплект](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/sovet-top-direktorov.zip) | [Инструкция для владельца своего бота](telegram/README.md). Требуются отдельные ключи и работающая служба |
+| Claude в браузере или приложении | [board.zip](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/board.zip) | Не распаковывайте. В Plugins → Add → Upload plugin загрузите архив. В прежнем меню Customize → Skills → + → Create skill → Upload a skill. Проверьте включение навыка |
+| Claude Code | [Для Claude Code](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/claude-code.zip) | Распакуйте в папку проекта. Должен получиться путь `.claude/skills/board/SKILL.md`. Начните новый диалог с `/board` |
+| Codex | [Для Codex и Antigravity](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/codex-antigravity.zip) | Распакуйте в папку проекта. Проверьте `.agents/skills/board/SKILL.md`. В новом диалоге наберите `$board` |
+| Google Antigravity | [Для Antigravity и Codex](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/codex-antigravity.zip) | Тот же путь `.agents/skills/board/SKILL.md`. В новом диалоге наберите `/board` |
+| Gemini CLI, GitHub Copilot с поддержкой навыков | [Общий архив](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/codex-antigravity.zip) | Тот же путь в проекте. Попросите использовать навык board |
+| ChatGPT, Gemini и другие чаты с файлами | [Два файла для чата](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/chat.zip) | Распакуйте и прикрепите BOARD.md и KNOWLEDGE.txt вместе. Напишите «Проведи совет по BOARD.md с полной базой KNOWLEDGE.txt» |
+| Telegram | [Полный комплект](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/sovet-top-direktorov.zip) | [Инструкция для владельца своего бота](telegram/README.md). Требуются отдельные ключи и работающая служба |
 
 Для обычного чата это подключение материалов к беседе. Постоянная установка доступна в приложениях с поддержкой навыков. Поддержка зависит от версии, политики организации и ограничений на размер материалов. Если нет загрузки файлов, можно вставить правила и текст нужного профиля вручную. Полный совет в этом случае недоступен без остальных профилей.
 
 ### Одна установка для нескольких приложений
 
-В [полном комплекте](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/sovet-top-direktorov.zip) есть установщик для Windows, macOS и Linux с Python 3.10 или новее. Скачайте и распакуйте комплект. Откройте терминал (окно для ввода команд) внутри папки, где лежит install.py. Для Mac или Linux введите `python3 install.py`, для Windows — `py -3 install.py`. Прочитайте условия и введите 1. Две копии будут доступны локальным приложениям во всех проектах этого пользователя. Для веб-версии Claude загрузите board.zip отдельно.
+В [полном комплекте](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/sovet-top-direktorov.zip) есть установщик для Windows, macOS и Linux с Python 3.10 или новее. Скачайте и распакуйте комплект. Откройте терминал (окно для ввода команд) внутри папки, где лежит install.py. Для Mac или Linux введите `python3 install.py`, для Windows — `py -3 install.py`. Прочитайте условия и введите 1. Две копии будут доступны локальным приложениям во всех проектах этого пользователя. Для веб-версии Claude загрузите board.zip отдельно.
 
 Если нужен один вариант, добавьте после install.py слово claude для Claude Code или shared для общей папки. Для одного проекта добавьте `--project "путь к папке проекта"`. Установщик работает без сети. Он проверит копии и не затрёт файлы при отличиях. Для обновления сначала перенесите предыдущую папку board за пределы skills, затем повторите установку. Для удаления перенесите установленную папку board за пределы skills. Не подключайте одновременно две версии в одном приложении.
 
 Можно обойтись без Python. Распакуйте board.zip и скопируйте папку board целиком в `~/.agents/skills/` для Codex и Antigravity или в `~/.claude/skills/` для Claude Code. Символ ~ означает папку пользователя. На Windows это `%USERPROFILE%`. В проектных архивах папки с точкой могут быть скрыты. На Mac их показывает сочетание Command + Shift + точка. Если распаковка создала дополнительную папку с названием архива, перенесите из неё только вложенную папку board в соответствующий каталог skills. Если skills уже существует, сохраните остальные навыки.
 
-**Проверка после установки.** Начните новый диалог и напишите «Используй board. Найди в исходной базе Михаила Дашкиева раздел о золотых действиях. Назови его критерии. Потом объясни пример с восемью часами согласований из дополнения». В ответе должны быть отдельно обозначены исходные критерии и расчёт двух свободных часов в неделю. Если ответ опирается только на карточку, проверьте вложенную папку knowledge и доступ приложения к ней.
+**Проверка после установки.** Начните новый диалог и напишите «Используй board. Найди в исходной базе Михаила Дашкиева раздел о золотых действиях. Назови его критерии. Потом объясни пример с восемью часами согласований из дополнения». В ответе должны быть отдельно обозначены исходные критерии и расчёт двух свободных часов в неделю. Если ответ опирается только на карточку, проверьте вложенную папку references и доступ приложения к ней.
 
 Пути установки сверены с документацией [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Claude Code](https://code.claude.com/docs/en/skills), [Antigravity](https://antigravity.google/docs/skills/), [Codex](https://developers.openai.com/codex/skills/), [Gemini CLI](https://geminicli.com/docs/cli/skills/) и [Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills). Проверка упаковки не заменяет пробный запуск в вашей версии приложения.
 
 ## Что попробовать
 
-[Скачать калькулятор окупаемости ИИ](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/latest/download/calculator.html). Откройте его в браузере без передачи данных.
+[Скачать калькулятор окупаемости ИИ](https://github.com/neuroboostpr-pixel/sovet-top-direktorov/releases/download/v2.1.0/calculator.html). Откройте его в браузере без передачи данных.
 
 Чтобы увидеть, почему упали продажи, попробуйте такой запрос.
 
@@ -60,8 +74,8 @@
 | Запрос | Результат |
 |---|---|
 | /deep | Все девять профилей, проверка допущений, расчёты и протокол |
-| /case | Близкий реальный пример и границы применимости |
-| /sources Имя | Материалы и ограничения источников |
+| /case | Близкий пример из базы и границы применимости |
+| /sources Имя | Имя файла, раздел и смысл идеи |
 | /ai | Оценка задач для внедрения ИИ, денег и рисков |
 | /protocol | Протокол решения и ответственные |
 | /review 7, /review 30, /review 90 | Сверка плана с фактами по контрольным датам |
@@ -73,29 +87,3 @@
 | /help или /reset | Помощь или новый разбор |
 
 Укажите цель, срок, ограничения, что уже пробовали и какие цифры известны. Уберите имена клиентов, контакты и коммерческие секреты.
-
-## Девять профилей
-
-- [Пётр Осипов](skills/board/references/osipov.md) — цели и повторяемость действий
-- [Михаил Дашкиев](skills/board/references/dashkiev.md) — рост, делегирование и роль владельца
-- [Игорь Мгеладзе](skills/board/references/mgeladze.md) — смысл цели и ресурс команды
-- [Игорь Рыбаков](skills/board/references/rybakov.md) — партнёрство, влияние и капитал
-- [Олег Тиньков](skills/board/references/tinkov.md) — отстройка бренда, сервис и риск
-- [Оскар Хартманн](skills/board/references/hartmann.md) — фокус и долгосрочный выбор
-- [Михаил Гребенюк](skills/board/references/grebenyuk.md) — управление продажами и командой
-- [Андрей Калашников](skills/board/references/kalashnikov.md) — регулярное управление и проверка ценности продукта
-- [Кирилл Безиков](skills/board/references/bezikov.md) — системный анализ и внедрение ИИ
-
-Это имитация способов анализа в одной языковой модели. Упомянутые люди не участвуют в совещании. Проект не заявляет об их поддержке. Открытые материалы указаны в карточках. Для части видео использованы публичные описания и оглавления. Вопросы, примеры и проверки разработаны для совета. Проверяйте выводы на данных своей компании.
-
-## Как вернуться к решению
-
-Сохраните ответ /protocol. В дату проверки приложите его и фактические цифры к /review 7, 30 или 90. Это проверка по запросу. В Telegram доступно добровольное напоминание через /track при работающем боте. Обычный файл сам сообщений не рассылает.
-
-## Что изменилось
-
-Вместо обязательного согласования каждой позиции участники проверяют разные причины. Появились расчёт предельного результата, условия остановки и повторная проверка. Полные исходные конспекты дополнены. Отдельные карточки помогают ориентироваться в базе. Внешние изображения автоматически не загружаются.
-
-В разработке учтены [LLM Council](https://github.com/karpathy/llm-council) с перекрёстной оценкой, [Board of Directors](https://github.com/markusbegerow/board-of-directors) с разделением ролей и методов и [The Boardroom](https://github.com/kevinmhorvath/theboardroom) с решением о запуске на условиях. Код этих проектов не включён.
-
-[Сценарии проверки качества](CHECKS.md)

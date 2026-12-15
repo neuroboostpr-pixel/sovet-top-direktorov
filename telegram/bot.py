@@ -10,7 +10,7 @@ SIGN = (ROOT / 'LICENSE.md').read_text(encoding='utf-8').split('двух стр�
 RULES = BOARD.replace(SIGN, '') + """
 Подпись добавит приложение. Не включай её и контакты самостоятельно.
 У тебя нет доступа к веб-поиску и календарю. Даты бери из переданной даты UTC.
-Используй ссылки карточек. Уложи решение и запись протокола в 2900 символов.
+Используй фрагменты конспектов. Уложи решение и запись протокола в 2900 символов.
 """
 HELLO = """Совет ТОП директоров моделирует девять подходов по открытым материалам и авторской базе. Реальные люди не участвуют. Сообщения для разбора идут в OpenAI. Не указывайте личные данные и секреты. История в памяти процесса до часа бездействия. Сохраните протокол у себя.
 Для согласия и начала нажмите /agree. Затем /quick, /deep, /ai или /protocol с задачей. /track включает напоминания через 7, 30 и 90 суток от команды, /cancel отменяет, /reset очищает диалог и напоминания. /review с номером дня, протоколом и фактами запускает проверку. Условия https://github.com/neuroboostpr-pixel/sovet-top-direktorov/blob/main/LICENSE.md"""
@@ -45,8 +45,8 @@ def fragments(messages):
         m['content'].lower() for m in messages if m['role']=='user')[-3500:]))
     stems={w[:5] for w in terms if w not in {'очень','который','нужно','можно','почему','чтобы','совет','будет','хочу'}}
     parts=[]
-    for path in sorted((ROOT/'skills'/'board'/'knowledge').glob('*.*')):
-        raw,addition=path.read_text(encoding='utf-8-sig').split('ДОПОЛНЕНИЕ СОВЕТА 2.0',1)
+    for path in sorted((ROOT/'skills'/'board'/'references').glob('*.*')):
+        raw,addition=path.read_text(encoding='utf-8-sig').split('ДОПОЛНЕНИЕ СОВЕТА 2.1',1)
         rows=raw.splitlines()
         groups=[]
         for start in range(0,len(rows),6):
@@ -55,7 +55,7 @@ def fragments(messages):
             if len(chunk)>60:
                 groups.append((len(stems & words),-start,chunk))
         chosen=sorted(groups,reverse=True)[:2]
-        parts.append(path.name+'\n'+'\n'.join(f'С строки {1-pos}. {chunk}' for _,pos,chunk in chosen)+'\nДополнение '+addition.split('Подход и открытые материалы')[0])
+        parts.append(path.name+'\n'+'\n'.join(f'С строки {1-pos}. {chunk}' for _,pos,chunk in chosen)+'\nДополнение '+addition)
     return '\n\n'.join(parts)
 
 
