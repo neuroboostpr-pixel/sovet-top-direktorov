@@ -1,0 +1,24 @@
+{
+  "name": "sovet-top-direktorov",
+  "version": "1.0.0",
+  "author": {
+    "name": "Кирилл Безиков"
+  },
+  "description": "Совет ТОП директоров Кирилла Безикова. Девять экспертных подходов к бизнес-решениям.",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Совет ТОП директоров · Кирилл Безиков",
+        "developerName": "Кирилл Безиков",
+        "shortDescription": "Стратегия, риски и проверка решений",
+        "longDescription": "Совет ТОП директоров Кирилла Безикова. Девять экспертных подходов к бизнес-решениям.\n\nСовет ТОП директоров · Автор — Кирилл Безиков · [Нейро Ликбезик](https://t.me/+ZDbOrGpaK_NiMThi)\nЕсли хотите обсудить маркетинг, разработку ИИ-агентов или внедрение ИИ в бизнес, [напишите Марии](https://t.me/m/jTRglDKqYzU0).",
+        "defaultPrompt": "/start_meeting",
+        "category": "Other",
+        "capabilities": []
+      }
+    }
+  },
+  "repository": "https://github.com/neuroboostpr-pixel/sovet-top-direktorov",
+  "license": "SEE LICENSE IN LICENSE.md"
+}
