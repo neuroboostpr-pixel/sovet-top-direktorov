@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Экономика ИИ · Кирилл Безиков</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw;max-width:1140px;background:#f5f3ed;color:#163c35;font:17px/1.45 system-ui}h1{font-size:clamp(31px,5vw,66px);letter-spacing:-.045em;margin:.4em 0}header{border-bottom:1px solid;padding-bottom:14px}main,form{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}form{grid-template-columns:1fr 1fr}label{display:flex;flex-direction:column;justify-content:space-between;font-size:15px}input{display:block;width:100%;margin-top:6px;font:600 20px system-ui;background:white;border:1px solid #a9bcb1;border-radius:6px;padding:10px}button{font:inherit;border:1px solid;border-radius:6px;background:none;color:inherit;padding:10px;cursor:pointer}aside{padding:24px;background:#103c35;color:white;border-radius:12px}strong{display:block;color:#d9fb92;font-size:clamp(24px,3vw,38px);margin-bottom:16px;overflow-wrap:anywhere}footer,details{margin-top:28px;border-top:1px solid;padding-top:18px}a{color:inherit}summary{cursor:pointer} @media(max-width:760px){main{grid-template-columns:1fr}body{padding:20px}form{gap:12px}}
+</style>
+<header>СОВЕТ ТОП ДИРЕКТОРОВ　 /　 Кирилл Безиков</header>
+<h1>Окупится ли помощник с ИИ?</h1>
+<p>Замените учебные значения своими. Расчёт выполняется на устройстве. Данные никуда не отправляются.</p>
+<main><form id="form" onsubmit="return false"></form>
+<aside aria-live="polite" id="result"></aside></main>
+<details><summary>Как проверить расчёт</summary><p>Время = объём × разница минут / 60. Если проверка уже включена в новое время, укажите для неё 0. Денежный эффект = отменённые выплаты + дополнительный заработок после прямых затрат − расходы на сервис − дополнительные потери. Не учитывайте одни и те же часы дважды. Разовые расходы делятся на положительный месячный эффект. Срок простой, без учёта стоимости денег и изменения объёмов.</p><p>Для разбора отправьте совету команду /ai и данные без имён клиентов. Проверьте ошибки отдельно. Положительный результат сам по себе не даёт оснований для автоматической отправки клиенту.</p></details>
+<footer>Совет ТОП директоров · Автор — Кирилл Безиков · <a href="https://t.me/+ZDbOrGpaK_NiMThi">Нейро Ликбезик</a><br>Если хотите обсудить маркетинг, разработку ИИ-агентов или внедрение ИИ в бизнес, <a href="https://t.me/m/jTRglDKqYzU0">напишите Марии</a>.</footer>
+<script>
+const labels=['Операций за месяц','Минут вручную на одну','Минут с ИИ без проверки','Минут на проверку и правки','Отменённые выплаты, ₽/мес.','Дополнительный заработок, ₽/мес.','Сервис и поддержка, ₽/мес.','Потери от ошибок, ₽/мес.','Разовый запуск, ₽'];
+const form=document.querySelector('form'), result=document.querySelector('aside');
+const fields=labels.map((name,i)=>{const label=document.createElement('label'),input=document.createElement('input');label.textContent=name;input.type='number';input.min=0;input.max=1e12;input.step=i?'any':'1';input.required=true;label.append(input);form.append(label);return input});
+function calc([n,b,a,c,w,g,s,e,k]){const net=w+g-s-e;return [(b-a-c)*n/60,net,net>0?k/net:null]}
+const fmt=v=>v.toLocaleString('ru-RU',{maximumFractionDigits:2});
+function update(){
+if(!form.checkValidity()){result.textContent='Заполните все поля неотрицательными числами. Число операций должно быть целым.';return}
+const v=fields.map(f=>f.valueAsNumber),[h,net,m]=calc(v);
+result.innerHTML='Изменение доступного времени<strong>'+fmt(h)+' ч/мес.</strong>Денежный эффект<strong>'+fmt(net)+' ₽/мес.</strong>Возврат вложений<strong>'+(v[8]===0?'Нет вложений':m===null?'Не окупается':fmt(m)+' мес.')+'</strong>Итог за 90 дней при трёх равных месяцах с учётом запуска<strong>'+fmt(3*net-v[8])+' ₽</strong>'+(net>0?'Дополнительные потери в '+fmt(net)+' ₽/мес. обнулят выгоду.':'Проверьте, можно ли упростить задачу без подписки.')}
+const button=document.createElement('button');button.type='button';button.textContent='Вернуть пример';button.onclick=()=>{fields.forEach((f,i)=>f.value=[400,17,6,2,12000,0,9000,0,21000][i]);update()};form.append(button);form.oninput=update;button.onclick();
+</script></html>
